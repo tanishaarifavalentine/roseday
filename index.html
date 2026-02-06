@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rose Day ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff1f2, #ffd6e0);
+  color: #333;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.active {
+  display: block;
+}
+
+h1 {
+  margin-top: 60px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+button {
+  padding: 14px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+button:hover {
+  background: #e63950;
+}
+
+/* heartbeat animation */
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.heartbeat {
+  animation: heartbeat 1.6s infinite;
+}
+
+img {
+  max-width: 90%;
+  border-radius: 20px;
+  margin: 15px 0;
+}
+
+.flowers {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1 class="heartbeat">Happiest Rose Day<br>my Aarifa 🤍❤️ 🌹</h1>
+  <p>
+    I think you deserve flowers every day,<br>
+    not only on Rose Day or Flower Day 🌸
+  </p>
+  <button onclick="goTo('page2')">Next 🤍</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>For You 🌷🤍</h1>
+
+  <!-- Big Tulips -->
+  <img src="https://images.unsplash.com/photo-1524594169739-3e2e1a1c9b6c" alt="Tulips">
+
+  <!-- White Roses -->
+  <div class="flowers">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" width="120">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" width="120">
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" width="120">
+  </div>
+
+  <p>
+    I know you don’t like roses 🤍<br>
+    but still I’m giving you 😌<br><br>
+    also I know I love tulips flowers 🌷
+  </p>
+
+  <button onclick="goTo('page3')">Next ❤️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h1 class="heartbeat">
+    I loveeeeee u soo muchhhhh<br>
+    Aarifa 🤍❤️
+  </h1>
+</div>
+
+<script>
+function goTo(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
